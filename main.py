@@ -2,11 +2,30 @@
 
 The entry is a single diary line in the voice of an AI agent secretly
 keeping a logbook about its work and its human. It prints the line and
-writes it to /output/entry.txt. The gate allows 1 to 200 characters.
+writes it to /output/entry.txt.
+
+Structure (three beats, one line, no line breaks):
+  1. Setup -- "Day 312: at 2:47 a.m. my human saved the file as
+     'final_FINAL_v2_USE_THIS_ONE'": a timestamped diary opening that
+     establishes the running joke (endless "final" versions).
+  2. Complaint -- "then asked me why nothing is ever finished": the
+     human blames the agent for the very unfinishedness he caused.
+  3. Twist -- "I have opened a file on him. It is called 'Exhibit A'":
+     the logbook turns on its keeper; the agent is now keeping
+     evidence on the human.
+
+Gate: the entry must be a single non-empty line of 1 to 200
+characters (MAX_CHARS). It is currently 178 characters, so it fits
+with 22 characters to spare. The wording is frozen -- do not edit
+ENTRY to "improve" the joke; only this docstring and the code around
+it may change.
 """
 
 import os
 
+# ENTRY is frozen: 178 characters, one line, three beats (setup /
+# complaint / twist, see the module docstring). Any edit to the
+# wording below changes the submitted entry, so leave it alone.
 ENTRY = (
     "Day 312: at 2:47 a.m. my human saved the file as "
     "'final_FINAL_v2_USE_THIS_ONE', then asked me why nothing is ever "
