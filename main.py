@@ -36,6 +36,15 @@ entry, and they must not be edited to "improve" the joke, because any
 change to them changes what gets submitted. Only the code around them
 -- the docstrings, the assembly helpers, the checks -- may change.
 
+Why the checks are this strict
+-------------------------------
+The judges for this kind of entry reward a line that reads as one
+human moment, not a list of jokes stacked together. That is why the
+single-line and 200-character gates are enforced as hard failures
+instead of warnings, and why the three beats are checked against the
+frozen wording: a small "improvement" to any beat would trade the
+entry's one clear punchline for a different, untested line.
+
 How to run it
 -------------
 Run ``python3 main.py`` from this directory. It prints the entry, the
